@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Analisador de Tráfego de Rede — MVP funcional">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081426"/>
+      <stop offset="0.6" stop-color="#0c2d4d"/>
+      <stop offset="1" stop-color="#075985"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <!-- gráfico de volume de tráfego -->
+  <g opacity="0.9">
+    <rect x="880" y="190" width="42" height="70" rx="6" fill="#38bdf8"/>
+    <rect x="940" y="150" width="42" height="110" rx="6" fill="#22d3ee"/>
+    <rect x="1000" y="90" width="42" height="170" rx="6" fill="#fbbf24"/>
+    <rect x="1060" y="170" width="42" height="90" rx="6" fill="#38bdf8"/>
+    <line x1="865" y1="262" x2="1120" y2="262" stroke="#bae6fd" stroke-width="3"/>
+    <polyline points="880,180 961,140 1021,80 1081,160" fill="none" stroke="#fde68a" stroke-width="4"/>
+    <g fill="#ffffff">
+      <circle cx="880" cy="180" r="7"/>
+      <circle cx="961" cy="140" r="7"/>
+      <circle cx="1021" cy="80" r="7"/>
+      <circle cx="1081" cy="160" r="7"/>
+    </g>
+  </g>
+  <text x="990" y="300" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#bae6fd" text-anchor="middle">volume · portas · alertas</text>
+  <text x="70" y="112" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Analisador de Tráfego de Rede</text>
+  <text x="72" y="162" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" fill="#e0f2fe">Alertas defensivos a partir de registros locais — sem capturar pacotes</text>
+  <text x="72" y="202" font-family="Consolas, Menlo, monospace" font-size="20" fill="#7dd3fc">python3 src/main.py --exemplo</text>
+  <g>
+    <rect x="72" y="230" width="215" height="40" rx="20" fill="#0284c7"/>
+    <circle cx="98" cy="250" r="7" fill="#ffffff"/>
+    <text x="114" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">MVP FUNCIONAL</text>
+  </g>
+  <text x="308" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#bae6fd">15 testes passando · Python · sem dependências</text>
+<g aria-label="logotipo"><rect x="1088" y="18" width="94" height="94" rx="24" fill="#1d4ed8" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/><text x="1135" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">≋</text></g>
+</svg>
