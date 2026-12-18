@@ -1,36 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Analisador de Tráfego de Rede — MVP funcional">
-  <defs>
-    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#081426"/>
-      <stop offset="0.6" stop-color="#0c2d4d"/>
-      <stop offset="1" stop-color="#075985"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="320" fill="url(#fundo)"/>
-  <!-- gráfico de volume de tráfego -->
-  <g opacity="0.9">
-    <rect x="880" y="190" width="42" height="70" rx="6" fill="#38bdf8"/>
-    <rect x="940" y="150" width="42" height="110" rx="6" fill="#22d3ee"/>
-    <rect x="1000" y="90" width="42" height="170" rx="6" fill="#fbbf24"/>
-    <rect x="1060" y="170" width="42" height="90" rx="6" fill="#38bdf8"/>
-    <line x1="865" y1="262" x2="1120" y2="262" stroke="#bae6fd" stroke-width="3"/>
-    <polyline points="880,180 961,140 1021,80 1081,160" fill="none" stroke="#fde68a" stroke-width="4"/>
-    <g fill="#ffffff">
-      <circle cx="880" cy="180" r="7"/>
-      <circle cx="961" cy="140" r="7"/>
-      <circle cx="1021" cy="80" r="7"/>
-      <circle cx="1081" cy="160" r="7"/>
-    </g>
-  </g>
-  <text x="990" y="300" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#bae6fd" text-anchor="middle">volume · portas · alertas</text>
-  <text x="70" y="112" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Analisador de Tráfego de Rede</text>
-  <text x="72" y="162" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" fill="#e0f2fe">Alertas defensivos a partir de registros locais — sem capturar pacotes</text>
-  <text x="72" y="202" font-family="Consolas, Menlo, monospace" font-size="20" fill="#7dd3fc">python3 src/main.py --exemplo</text>
-  <g>
-    <rect x="72" y="230" width="215" height="40" rx="20" fill="#0284c7"/>
-    <circle cx="98" cy="250" r="7" fill="#ffffff"/>
-    <text x="114" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">MVP FUNCIONAL</text>
-  </g>
-  <text x="308" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#bae6fd">15 testes passando · Python · sem dependências</text>
-<g aria-label="logotipo"><rect x="1088" y="18" width="94" height="94" rx="24" fill="#1d4ed8" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/><text x="1135" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">≋</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-label="Analisador de Tráfego de Rede — MVP funcional">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04091a"/><stop offset="0.55" stop-color="#071228"/><stop offset="1" stop-color="#25265b"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+<linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.72" stop-color="#e8f2ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#6366f1" stop-opacity="0.42"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0v44" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+<clipPath id="clip"><rect width="1600" height="420" rx="36"/></clipPath>
+<style>
+.title{font-family:Inter,'Segoe UI',Arial,Helvetica,sans-serif;font-size:66px;font-weight:800;letter-spacing:-1.5px;fill:url(#titleGrad)}
+.sub{font-family:Inter,'Segoe UI',Arial,Helvetica,sans-serif;font-size:27px;fill:#c7d6ee}
+.eyebrow{font-family:Inter,'Segoe UI',Arial,sans-serif;font-size:17px;font-weight:700;letter-spacing:3.5px;fill:#22d3ee}
+.pill{font-family:Inter,'Segoe UI',Arial,sans-serif;font-size:19px;font-weight:600;fill:#dbe7fa;text-anchor:middle}
+.pill-on{fill:#06121f;font-weight:800}
+.chip{font-family:'JetBrains Mono',Consolas,Menlo,monospace;font-size:16px;fill:#e6eefc}
+</style>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1600" height="420" fill="url(#bg)"/>
+<rect width="1600" height="420" fill="url(#grid)"/>
+<circle cx="1320" cy="190" r="330" fill="url(#glow)"/>
+<circle cx="120" cy="430" r="300" fill="url(#glow2)"/>
+<polygon points="760,0 980,0 700,420 520,420" fill="#ffffff" opacity="0.028"/>
+<polygon points="1060,0 1140,0 880,420 820,420" fill="#ffffff" opacity="0.035"/>
+<circle cx="1120" cy="96" r="4" fill="#22d3ee" opacity="0.8"/><circle cx="1490" cy="120" r="5" fill="#22d3ee" opacity="0.7"/><circle cx="1160" cy="352" r="4" fill="#22d3ee" opacity="0.6"/><circle cx="1510" cy="270" r="3" fill="#22d3ee" opacity="0.8"/><circle cx="1040" cy="180" r="3" fill="#22d3ee" opacity="0.5"/><circle cx="700" cy="66" r="3" fill="#22d3ee" opacity="0.45"/><circle cx="980" cy="368" r="4" fill="#22d3ee" opacity="0.4"/>
+<circle cx="1310" cy="210" r="168" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.6" stroke-dasharray="3 9"/>
+<circle cx="1310" cy="210" r="140" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.4"/>
+<circle cx="1478" cy="210" r="6" fill="#22d3ee"/>
+<circle cx="1310" cy="42" r="5" fill="#6366f1"/>
+<g>
+<rect x="1192" y="92" width="236" height="236" rx="62" fill="url(#accent)"/>
+<rect x="1192" y="92" width="236" height="236" rx="62" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+<clipPath id="sq"><rect x="1192" y="92" width="236" height="236" rx="62"/></clipPath><g clip-path="url(#sq)"><ellipse cx="1310" cy="112" rx="160" ry="54" fill="#ffffff" opacity="0.20"/></g>
+<rect x="1212" y="112" width="196" height="196" rx="48" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.6"/>
+<g transform="translate(1238,138) scale(1.44)"><path fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M8 62h20l10-26 14 40 12-24h28" /><path fill="none" stroke="#22d3ee" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M14 88V74M34 88V66M54 88V78M74 88V60M90 88V70" opacity="0.9"/><circle cx="38" cy="36" r="5" fill="#22d3ee"/><circle cx="64" cy="52" r="5" fill="#ffffff"/></g>
+</g>
+<g><rect x="1132" y="44" width="93.0" height="38" rx="19" fill="#0b1626" fill-opacity="0.82" stroke="#22d3ee" stroke-opacity="0.55"/><circle cx="1151" cy="63" r="4" fill="#22d3ee"/><text x="1163" y="69" class="chip">volume</text></g><g><rect x="1086" y="300" width="93.0" height="38" rx="19" fill="#0b1626" fill-opacity="0.82" stroke="#22d3ee" stroke-opacity="0.55"/><circle cx="1105" cy="319" r="4" fill="#22d3ee"/><text x="1117" y="325" class="chip">portas</text></g><g><rect x="1408" y="318" width="103.5" height="38" rx="19" fill="#0b1626" fill-opacity="0.82" stroke="#22d3ee" stroke-opacity="0.55"/><circle cx="1427" cy="337" r="4" fill="#22d3ee"/><text x="1439" y="343" class="chip">alertas</text></g>
+<rect x="86" y="52" width="403.6" height="40" rx="20" fill="#22d3ee" fill-opacity="0.13" stroke="#22d3ee" stroke-opacity="0.5"/>
+<circle cx="108" cy="72" r="5" fill="#22d3ee"/>
+<text x="124" y="78" class="eyebrow">CIBERSEGURANÇA DEFENSIVA</text>
+<text x="86" y="140" class="title">Analisador de Tráfego</text><text x="86" y="206" class="title">de Rede</text>
+<text x="88" y="256" class="sub">Alertas defensivos a partir de registros</text><text x="88" y="294" class="sub">locais — sem capturar pacotes</text>
+<rect x="86" y="330" width="218.0" height="44" rx="22" fill="url(#accent)"/><text x="195.0" y="359" class="pill pill-on">●  MVP FUNCIONAL</text><rect x="320.0" y="330" width="241.0" height="44" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.22"/><text x="440.5" y="359" class="pill">15 testes passando</text><rect x="577.0" y="330" width="103.0" height="44" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.22"/><text x="628.5" y="359" class="pill">Python</text>
+<text x="1516" y="72" text-anchor="end" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#ffffff" fill-opacity="0.55">ALLISON GRATIVOL</text>
+<rect x="1.5" y="1.5" width="1597" height="417" rx="36" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="3"/>
+</g>
 </svg>

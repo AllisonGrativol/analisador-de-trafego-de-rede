@@ -1,7 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logotipo Analisador de Tráfego de Rede">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#93c5fd"/></linearGradient></defs>
-<rect x="10" y="10" width="220" height="220" rx="52" fill="url(#g)"/>
-<rect x="10" y="10" width="220" height="220" rx="52" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
-<circle cx="185" cy="55" r="42" fill="#ffffff" opacity="0.14"/>
-<text x="120" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">≋</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Logotipo Analisador de Tráfego de Rede">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+<radialGradient id="sheen" cx="0.3" cy="0.18" r="0.85"><stop offset="0" stop-color="#ffffff" stop-opacity="0.38"/><stop offset="0.55" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.4" fill="#ffffff" fill-opacity="0.16"/></pattern>
+<clipPath id="c"><rect x="14" y="14" width="484" height="484" rx="122"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect x="14" y="14" width="484" height="484" rx="122" fill="url(#g)"/>
+<rect x="14" y="14" width="484" height="484" fill="url(#dots)"/>
+<circle cx="256" cy="256" r="196" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="2.4" stroke-dasharray="4 12"/>
+<circle cx="256" cy="256" r="168" fill="#04101f" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+<rect x="14" y="14" width="484" height="484" fill="url(#sheen)"/>
+<g transform="translate(106,106) scale(3)"><path fill="none" stroke="#ffffff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" d="M8 62h20l10-26 14 40 12-24h28" /><path fill="none" stroke="#22d3ee" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" d="M14 88V74M34 88V66M54 88V78M74 88V60M90 88V70" opacity="0.9"/><circle cx="38" cy="36" r="5" fill="#22d3ee"/><circle cx="64" cy="52" r="5" fill="#ffffff"/></g>
+<circle cx="430" cy="86" r="13" fill="#ffffff" fill-opacity="0.92"/>
+<circle cx="86" cy="430" r="8" fill="#ffffff" fill-opacity="0.55"/>
+</g>
+<rect x="14" y="14" width="484" height="484" rx="122" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="3"/>
 </svg>
